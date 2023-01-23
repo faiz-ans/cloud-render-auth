@@ -1,6 +1,6 @@
 # Auth0 Extenstibility Code
 
-This repsoitory contains all of the code used to extend the functionality of the Auth0 tenant, including Actions, Rules, and Hooks.
+This repsoitory contains all of the code used to extend the functionality of the Auth0 tenant.
 
 ## Actions
 
