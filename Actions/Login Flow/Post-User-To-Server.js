@@ -12,8 +12,7 @@ exports.onExecutePostLogin = async ( event, api ) => {
 
     //POST User to API Server
     await axios.post( server + "/user/", { 
-        'given_name' : event.user.given_name,
-        'family_name' : event.user.family_name,
+        'username' : event.user.username,
         'email' : event.user.email
     })
     .then( function ( response ) {
